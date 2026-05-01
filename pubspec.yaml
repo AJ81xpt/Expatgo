@@ -1,0 +1,41 @@
+name: expat_life_app
+description: Expatgo relocation planning app
+publish_to: 'none'
+
+version: 1.0.4+5
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  provider: ^6.1.2
+  shared_preferences: ^2.5.4
+  http: ^1.2.1
+  url_launcher: ^6.3.0
+  share_plus: ^7.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.2
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/cost_by_country.json
+    - assets/logo/
+    - assets/mascot/
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: assets/logo/app_icon.png
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: assets/logo/app_icon.png
+
+  

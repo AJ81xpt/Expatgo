@@ -1,0 +1,636 @@
+{
+  "ZA": {
+    "sourceName": "Starter estimate dataset",
+    "sourceUrl": "https://www.numbeo.com/cost-of-living/",
+    "currency": "ZAR",
+    "areas": [
+      {
+        "area": "Cape Town",
+        "baseRent": 14500,
+        "baseUtilities": 1800,
+        "baseInternet": 850,
+        "baseGroceries": 3200,
+        "baseTransport": 1200,
+        "note": "Popular expat city but safety varies strongly by neighborhood."
+      },
+      {
+        "area": "Johannesburg",
+        "baseRent": 12500,
+        "baseUtilities": 1700,
+        "baseInternet": 850,
+        "baseGroceries": 3000,
+        "baseTransport": 1300,
+        "note": "Major business hub with mixed safety levels."
+      },
+      {
+        "area": "Durban",
+        "baseRent": 10500,
+        "baseUtilities": 1600,
+        "baseInternet": 800,
+        "baseGroceries": 2900,
+        "baseTransport": 1100,
+        "note": "Coastal lifestyle city with lower cost than Cape Town."
+      }
+    ]
+  },
+
+  "PT": {
+    "sourceName": "Starter estimate dataset",
+    "sourceUrl": "https://www.numbeo.com/cost-of-living/",
+    "currency": "EUR",
+    "areas": [
+      {
+        "area": "Lisbon",
+        "baseRent": 1350,
+        "baseUtilities": 140,
+        "baseInternet": 40,
+        "baseGroceries": 260,
+        "baseTransport": 45,
+        "note": "Capital city with strong expat community and good English availability."
+      },
+      {
+        "area": "Porto",
+        "baseRent": 1050,
+        "baseUtilities": 130,
+        "baseInternet": 38,
+        "baseGroceries": 240,
+        "baseTransport": 40,
+        "note": "Popular alternative to Lisbon."
+      },
+      {
+        "area": "Algarve",
+        "baseRent": 1100,
+        "baseUtilities": 135,
+        "baseInternet": 38,
+        "baseGroceries": 245,
+        "baseTransport": 50,
+        "note": "Very popular expat coastal region."
+      },
+      {
+        "area": "Madeira",
+        "baseRent": 950,
+        "baseUtilities": 125,
+        "baseInternet": 38,
+        "baseGroceries": 235,
+        "baseTransport": 40,
+        "note": "Growing remote-worker hub."
+      }
+    ]
+  },
+
+  "ES": {
+    "sourceName": "Starter estimate dataset",
+    "currency": "EUR",
+    "areas": [
+      {
+        "area": "Madrid",
+        "baseRent": 1350,
+        "baseUtilities": 140,
+        "baseInternet": 35,
+        "baseGroceries": 280,
+        "baseTransport": 45
+      },
+      {
+        "area": "Barcelona",
+        "baseRent": 1450,
+        "baseUtilities": 145,
+        "baseInternet": 35,
+        "baseGroceries": 285,
+        "baseTransport": 45
+      },
+      {
+        "area": "Valencia",
+        "baseRent": 1000,
+        "baseUtilities": 130,
+        "baseInternet": 33,
+        "baseGroceries": 250,
+        "baseTransport": 40
+      }
+    ]
+  },
+
+  "IT": {
+    "currency": "EUR",
+    "areas": [
+      {
+        "area": "Rome",
+        "baseRent": 1400,
+        "baseUtilities": 170,
+        "baseInternet": 30,
+        "baseGroceries": 300,
+        "baseTransport": 45
+      },
+      {
+        "area": "Milan",
+        "baseRent": 1550,
+        "baseUtilities": 180,
+        "baseInternet": 30,
+        "baseGroceries": 310,
+        "baseTransport": 50
+      },
+      {
+        "area": "Florence",
+        "baseRent": 1200,
+        "baseUtilities": 160,
+        "baseInternet": 29,
+        "baseGroceries": 285,
+        "baseTransport": 40
+      }
+    ]
+  },
+
+  "GR": {
+    "currency": "EUR",
+    "areas": [
+      {
+        "area": "Athens",
+        "baseRent": 900,
+        "baseUtilities": 150,
+        "baseInternet": 30,
+        "baseGroceries": 250,
+        "baseTransport": 35
+      },
+      {
+        "area": "Thessaloniki",
+        "baseRent": 750,
+        "baseUtilities": 140,
+        "baseInternet": 30,
+        "baseGroceries": 235,
+        "baseTransport": 30
+      },
+      {
+        "area": "Crete",
+        "baseRent": 800,
+        "baseUtilities": 145,
+        "baseInternet": 30,
+        "baseGroceries": 240,
+        "baseTransport": 35
+      }
+    ]
+  },
+
+  "MT": {
+    "currency": "EUR",
+    "areas": [
+      {
+        "area": "Sliema",
+        "baseRent": 1250,
+        "baseUtilities": 120,
+        "baseInternet": 35,
+        "baseGroceries": 260,
+        "baseTransport": 35
+      },
+      {
+        "area": "St Julians",
+        "baseRent": 1300,
+        "baseUtilities": 125,
+        "baseInternet": 35,
+        "baseGroceries": 265,
+        "baseTransport": 35
+      },
+      {
+        "area": "Gozo",
+        "baseRent": 900,
+        "baseUtilities": 110,
+        "baseInternet": 34,
+        "baseGroceries": 240,
+        "baseTransport": 30
+      }
+    ]
+  },
+
+  "MX": {
+    "currency": "MXN",
+    "areas": [
+      {
+        "area": "Mexico City",
+        "baseRent": 18000,
+        "baseUtilities": 1400,
+        "baseInternet": 600,
+        "baseGroceries": 4200,
+        "baseTransport": 800
+      },
+      {
+        "area": "Playa del Carmen",
+        "baseRent": 17000,
+        "baseUtilities": 1500,
+        "baseInternet": 650,
+        "baseGroceries": 4300,
+        "baseTransport": 700
+      },
+      {
+        "area": "Merida",
+        "baseRent": 12500,
+        "baseUtilities": 1300,
+        "baseInternet": 600,
+        "baseGroceries": 3700,
+        "baseTransport": 700
+      }
+    ]
+  },
+
+  "US": {
+    "currency": "USD",
+    "areas": [
+      {
+        "area": "Austin",
+        "baseRent": 1650,
+        "baseUtilities": 180,
+        "baseInternet": 70,
+        "baseGroceries": 350,
+        "baseTransport": 90
+      },
+      {
+        "area": "Miami",
+        "baseRent": 2100,
+        "baseUtilities": 190,
+        "baseInternet": 70,
+        "baseGroceries": 380,
+        "baseTransport": 95
+      },
+      {
+        "area": "Chicago",
+        "baseRent": 1750,
+        "baseUtilities": 200,
+        "baseInternet": 70,
+        "baseGroceries": 360,
+        "baseTransport": 85
+      }
+    ]
+  },
+
+  "AE": {
+    "currency": "AED",
+    "areas": [
+      {
+        "area": "Dubai",
+        "baseRent": 7000,
+        "baseUtilities": 700,
+        "baseInternet": 350,
+        "baseGroceries": 1400,
+        "baseTransport": 350
+      },
+      {
+        "area": "Abu Dhabi",
+        "baseRent": 6500,
+        "baseUtilities": 680,
+        "baseInternet": 350,
+        "baseGroceries": 1350,
+        "baseTransport": 320
+      },
+      {
+        "area": "Sharjah",
+        "baseRent": 4500,
+        "baseUtilities": 600,
+        "baseInternet": 330,
+        "baseGroceries": 1250,
+        "baseTransport": 300
+      }
+    ]
+  },
+
+  "TH": {
+    "currency": "THB",
+    "areas": [
+      {
+        "area": "Bangkok",
+        "baseRent": 18000,
+        "baseUtilities": 2500,
+        "baseInternet": 700,
+        "baseGroceries": 6500,
+        "baseTransport": 1800
+      },
+      {
+        "area": "Chiang Mai",
+        "baseRent": 12000,
+        "baseUtilities": 2200,
+        "baseInternet": 650,
+        "baseGroceries": 5500,
+        "baseTransport": 1400
+      },
+      {
+        "area": "Phuket",
+        "baseRent": 16000,
+        "baseUtilities": 2400,
+        "baseInternet": 700,
+        "baseGroceries": 6200,
+        "baseTransport": 1700
+      }
+    ]
+  },
+
+  "VN": {
+    "currency": "VND",
+    "areas": [
+      {
+        "area": "Ho Chi Minh City",
+        "baseRent": 12000000,
+        "baseUtilities": 1800000,
+        "baseInternet": 300000,
+        "baseGroceries": 5000000,
+        "baseTransport": 1200000
+      },
+      {
+        "area": "Hanoi",
+        "baseRent": 11000000,
+        "baseUtilities": 1700000,
+        "baseInternet": 300000,
+        "baseGroceries": 4800000,
+        "baseTransport": 1100000
+      },
+      {
+        "area": "Da Nang",
+        "baseRent": 8500000,
+        "baseUtilities": 1500000,
+        "baseInternet": 280000,
+        "baseGroceries": 4300000,
+        "baseTransport": 1000000
+      }
+    ]
+  },
+
+  "AU": {
+    "currency": "AUD",
+    "areas": [
+      {
+        "area": "Sydney",
+        "baseRent": 2600,
+        "baseUtilities": 220,
+        "baseInternet": 80,
+        "baseGroceries": 520,
+        "baseTransport": 170
+      },
+      {
+        "area": "Melbourne",
+        "baseRent": 2200,
+        "baseUtilities": 210,
+        "baseInternet": 80,
+        "baseGroceries": 500,
+        "baseTransport": 160
+      },
+      {
+        "area": "Brisbane",
+        "baseRent": 1900,
+        "baseUtilities": 200,
+        "baseInternet": 78,
+        "baseGroceries": 480,
+        "baseTransport": 150
+      }
+    ]
+  },
+
+  "NZ": {
+    "currency": "NZD",
+    "areas": [
+      {
+        "area": "Auckland",
+        "baseRent": 2450,
+        "baseUtilities": 210,
+        "baseInternet": 80,
+        "baseGroceries": 520,
+        "baseTransport": 170
+      },
+      {
+        "area": "Wellington",
+        "baseRent": 2100,
+        "baseUtilities": 205,
+        "baseInternet": 78,
+        "baseGroceries": 500,
+        "baseTransport": 155
+      },
+      {
+        "area": "Christchurch",
+        "baseRent": 1850,
+        "baseUtilities": 195,
+        "baseInternet": 75,
+        "baseGroceries": 470,
+        "baseTransport": 145
+      }      
+    ]
+  },
+  "GB": {
+    "sourceName": "Expatgo starter data",
+    "sourceUrl": "",
+    "currency": "GBP",
+    "areas": [
+      {
+        "area": "London",
+        "baseRent": 1800,
+        "baseUtilities": 180,
+        "baseInternet": 35,
+        "baseGroceries": 260,
+        "baseTransport": 180,
+        "note": "Highest costs in the UK. Strong jobs market but housing is expensive."
+      },
+      {
+        "area": "Manchester",
+        "baseRent": 1050,
+        "baseUtilities": 160,
+        "baseInternet": 32,
+        "baseGroceries": 220,
+        "baseTransport": 95,
+        "note": "Popular for value compared with London and good city infrastructure."
+      }
+    ]
+  },
+  "IE": {
+    "sourceName": "Expatgo starter data",
+    "sourceUrl": "",
+    "currency": "EUR",
+    "areas": [
+      {
+        "area": "Dublin",
+        "baseRent": 1750,
+        "baseUtilities": 170,
+        "baseInternet": 40,
+        "baseGroceries": 280,
+        "baseTransport": 110,
+        "note": "Very strong international jobs market but rents are high."
+      },
+      {
+        "area": "Cork",
+        "baseRent": 1250,
+        "baseUtilities": 150,
+        "baseInternet": 38,
+        "baseGroceries": 240,
+        "baseTransport": 85,
+        "note": "Smaller city with better balance between lifestyle and cost."
+      }
+    ]
+  },
+  "DE": {
+    "sourceName": "Expatgo starter data",
+    "sourceUrl": "",
+    "currency": "EUR",
+    "areas": [
+      {
+        "area": "Berlin",
+        "baseRent": 1200,
+        "baseUtilities": 180,
+        "baseInternet": 40,
+        "baseGroceries": 240,
+        "baseTransport": 70,
+        "note": "Popular with expats and remote workers, though rents have risen."
+      },
+      {
+        "area": "Munich",
+        "baseRent": 1650,
+        "baseUtilities": 190,
+        "baseInternet": 42,
+        "baseGroceries": 260,
+        "baseTransport": 75,
+        "note": "Higher salaries but among the most expensive German cities."
+      }
+    ]
+  },
+  "NL": {
+    "sourceName": "Expatgo starter data",
+    "sourceUrl": "",
+    "currency": "EUR",
+    "areas": [
+      {
+        "area": "Amsterdam",
+        "baseRent": 1700,
+        "baseUtilities": 170,
+        "baseInternet": 40,
+        "baseGroceries": 260,
+        "baseTransport": 90,
+        "note": "Very international and expat-friendly, but housing is expensive."
+      },
+      {
+        "area": "Rotterdam",
+        "baseRent": 1350,
+        "baseUtilities": 160,
+        "baseInternet": 38,
+        "baseGroceries": 240,
+        "baseTransport": 80,
+        "note": "Good value relative to Amsterdam with strong city infrastructure."
+      }
+    ]
+  },
+  "FR": {
+    "sourceName": "Expatgo starter data",
+    "sourceUrl": "",
+    "currency": "EUR",
+    "areas": [
+      {
+        "area": "Paris",
+        "baseRent": 1750,
+        "baseUtilities": 160,
+        "baseInternet": 35,
+        "baseGroceries": 280,
+        "baseTransport": 90,
+        "note": "Excellent infrastructure and lifestyle, but high housing costs."
+      },
+      {
+        "area": "Lyon",
+        "baseRent": 1150,
+        "baseUtilities": 145,
+        "baseInternet": 33,
+        "baseGroceries": 230,
+        "baseTransport": 70,
+        "note": "Popular alternative to Paris with strong quality of life."
+      }
+    ]
+  },
+  "SE": {
+    "sourceName": "Expatgo starter data",
+    "sourceUrl": "",
+    "currency": "SEK",
+    "areas": [
+      {
+        "area": "Stockholm",
+        "baseRent": 14500,
+        "baseUtilities": 1800,
+        "baseInternet": 400,
+        "baseGroceries": 3200,
+        "baseTransport": 970,
+        "note": "High quality of life, but housing and daily costs are high."
+      },
+      {
+        "area": "Gothenburg",
+        "baseRent": 11500,
+        "baseUtilities": 1700,
+        "baseInternet": 380,
+        "baseGroceries": 2900,
+        "baseTransport": 850,
+        "note": "Slightly lower-cost option than Stockholm with strong city services."
+      }
+    ]
+  },
+  "DK": {
+    "sourceName": "Expatgo starter data",
+    "sourceUrl": "",
+    "currency": "DKK",
+    "areas": [
+      {
+        "area": "Copenhagen",
+        "baseRent": 12500,
+        "baseUtilities": 1500,
+        "baseInternet": 300,
+        "baseGroceries": 2800,
+        "baseTransport": 750,
+        "note": "Very high-functioning city with high everyday costs."
+      },
+      {
+        "area": "Aarhus",
+        "baseRent": 9500,
+        "baseUtilities": 1350,
+        "baseInternet": 280,
+        "baseGroceries": 2500,
+        "baseTransport": 650,
+        "note": "Smaller but attractive option with slightly better value."
+      }
+    ]
+  },
+  "CA": {
+    "sourceName": "Expatgo starter data",
+    "sourceUrl": "",
+    "currency": "CAD",
+    "areas": [
+      {
+        "area": "Toronto",
+        "baseRent": 2400,
+        "baseUtilities": 180,
+        "baseInternet": 70,
+        "baseGroceries": 420,
+        "baseTransport": 156,
+        "note": "Big job market and strong expat appeal, but expensive housing."
+      },
+      {
+        "area": "Montreal",
+        "baseRent": 1600,
+        "baseUtilities": 160,
+        "baseInternet": 65,
+        "baseGroceries": 360,
+        "baseTransport": 100,
+        "note": "Often better value than Toronto or Vancouver."
+      }
+    ]
+  },
+  "PA": {
+    "sourceName": "Expatgo starter data",
+    "sourceUrl": "",
+    "currency": "USD",
+    "areas": [
+      {
+        "area": "Panama City",
+        "baseRent": 1100,
+        "baseUtilities": 110,
+        "baseInternet": 40,
+        "baseGroceries": 260,
+        "baseTransport": 45,
+        "note": "Main expat hub with the strongest services and infrastructure."
+      },
+      {
+        "area": "Boquete",
+        "baseRent": 800,
+        "baseUtilities": 90,
+        "baseInternet": 35,
+        "baseGroceries": 220,
+        "baseTransport": 35,
+        "note": "Popular with retirees and lifestyle-focused expats."
+      }
+    ]
+  }
+}
